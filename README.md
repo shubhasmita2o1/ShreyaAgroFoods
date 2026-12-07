@@ -72,3 +72,14 @@ npm run seed
 
 ## Architecture & Schema Documentation
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the complete system architecture, database schema overview, milestones, and external credential notes.
+
+---
+
+## Deploying to Vercel
+This repository includes [vercel.json](vercel.json) and [api/index.js](api/index.js) for full-stack Vercel deployment (Vite React SPA + Express Serverless API):
+1. Push the latest changes (`package.json`, `package-lock.json`, `vercel.json`, `api/index.js`) to GitHub.
+2. In **Vercel Project Settings → Environment Variables**, add:
+   - `DATABASE_URL`: Cloud PostgreSQL connection string (e.g. Neon, Supabase, or Vercel Postgres)
+   - `JWT_SECRET`: Strong random secret string
+   - `DEMO_MODE`: `true`
+3. Redeploy on Vercel. On the first `/api/*` request, the backend will auto-create all tables and seed the demo dataset.

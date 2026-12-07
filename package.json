@@ -2,6 +2,11 @@
   "name": "shreya-agro-erp",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
   "description": "Shreya Agro Foods Ltd. - Integrated FMCG Inventory & Workforce Management System",
   "scripts": {
     "install:all": "npm --prefix backend install && npm --prefix frontend install",
