@@ -1,3 +1,4 @@
+
 {
   "name": "shreya-agro-erp-backend",
   "version": "1.0.0",
@@ -7,6 +8,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch-path=src src/server.js",
+    "build": "node --check src/server.js",
     "seed": "node src/db/seed.js"
   },
   "dependencies": {
